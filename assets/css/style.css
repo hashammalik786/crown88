@@ -1035,17 +1035,7 @@ i {
   border-color: rgba(36,213,3,0.65) !important;
 }
 
-.slot-sidebar-nav > li.active > a,
-.slot-sidebar-nav > li > a.active {
-  background: linear-gradient(135deg, rgba(36,213,3,0.25), rgba(0,0,0,0.35)) !important;
-  border-color: rgba(36,213,3,0.85) !important;
-  box-shadow: 0 0 18px rgba(36,213,3,0.30) !important;
-}
 
-.btn-provider h2 { color: #eaffef !important; font-weight: 700 !important; }
-
-/* Fix your buggy selector effect (so not ALL i tags change) */
-li.active a, li.active i { color: #fff !important; }
 
 
 
